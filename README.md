@@ -44,6 +44,9 @@ This script executes the downloaded MSI installer with specified arguments to pe
 ## Install-Office.ps1
 This script added the option to load an Office XML deployment file using the variable `$OfficeXML` with the Office installer.
 
+## PnPUtil-Driver-Install.ps1
+This script installs an inf driver using PnPUtil.
+
 ## Prog-Finder.ps1
 This script will find a 32-bit or 64-bit installed application and output the version.
 
